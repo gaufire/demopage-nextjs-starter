@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "demopage": {
+      "url": "https://app.demopage.io/mcp"
+    },
+    "demopage-public": {
+      "url": "https://app.demopage.io/mcp/public"
+    }
+  }
+}

@@ -48,3 +48,17 @@ claude mcp add --transport http demopage-public https://app.demopage.io/mcp/publ
 ## License
 
 MIT
+
+## Option B: Install `@demopage/embed` from npm (zero-dependency CLI + React/Next.js helpers)
+
+```bash
+# Zero-install CLI: detects Next.js App Router, Pages Router, or Vite and prints snippet + CSP
+npx @demopage/embed init --demo your-link
+
+# Write DemoPage's OAuth + zero-auth public MCP servers into .cursor/mcp.json
+npx @demopage/embed mcp --write-cursor
+
+# Or install typed components (DemoPageNextScript, DemoPageButton)
+npm install @demopage/embed
+```
+
